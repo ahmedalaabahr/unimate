@@ -40,4 +40,4 @@ flutter run
 
 ## المستودع
 
-المشروع منشور في [`zaedvg3096432-droid/unimate`](https://github.com/zaedvg3096432-droid/unimate)، وتشمل معلومات المطور روابط [LinkedIn](https://www.linkedin.com/in/ahmed-alaa-897a633a8/) و[GitHub](https://github.com/zaedvg3096432-droid).
+المشروع منشور في [`ahmedalaabahr/unimate`](https://github.com/ahmedalaabahr/unimate)، وتشمل معلومات المطور روابط [LinkedIn](https://www.linkedin.com/in/ahmed-alaa-897a633a8/) و[GitHub](https://github.com/ahmedalaabahr).
